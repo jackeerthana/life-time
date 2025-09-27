@@ -1,0 +1,51 @@
+{
+  "1278211388514500619": {
+    "logChannelId": "1418994396170551386",
+    "securityChannelId": "1418994194571333762",
+    "moderation": {
+      "antiNuke": {
+        "enabled": true,
+        "maxActions": 5,
+        "timeWindow": 60000,
+        "autoRevert": true,
+        "trustedRoles": [],
+        "trustedUsers": []
+      },
+      "webhookProtection": {
+        "enabled": true,
+        "allowedUsers": [],
+        "allowedRoles": [],
+        "maxWebhooksPerHour": 3
+      },
+      "badWordFilter": {
+        "enabled": false,
+        "words": [],
+        "action": "delete",
+        "bypassRoles": [],
+        "warnThreshold": 3
+      },
+      "botWhitelist": {
+        "enabled": false,
+        "allowedBots": [],
+        "autoKick": true
+      },
+      "spamProtection": {
+        "enabled": true,
+        "maxMessages": 5,
+        "timeWindow": 10000,
+        "maxMentions": 3,
+        "action": "timeout",
+        "bypassRoles": []
+      },
+      "raidProtection": {
+        "enabled": true,
+        "maxJoins": 5,
+        "timeWindow": 60000,
+        "newAccountAge": 604800000,
+        "action": "kick",
+        "autoLockdown": false
+      }
+    },
+    "jtcChannelId": "1418993871647412305"
+  }
+}
